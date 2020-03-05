@@ -5,8 +5,19 @@
 
 Om uiteindelijk  een dating app feature te ontwikkelen heb ik vooraf onderzoek naar andere dating apps en websites gedaan. Ik heb hierbij gekeken hoe de bedrijven achter de applicaties en websites bepaalde functies uitlichten zodat de gebruikers een fijn gevoel krijgen bij het gebruik van de app.  
 Dit zijn de applicaties  en websites waar ik naar gekeken heb.
+***
+### Job stories
+#### Vragen beantwoorden
+Als ik interesse heb in iemand wil ik vragen kunnen beantwoorden zodat de foto van de andere persoon steeds duidelijker in beeld komt.
+
+#### Account aanmaken
+Als ik een datingapp gedownload heb, wil ik er voor zorgen dat mijn  profiel zo goed mogelijk overeenkomt met mijn persoonlijkheid zodat ik een goede eerste indruk achterlaat.
+#### Keuze maken
+Als ik de app gebruik wil ik duidelijk kunnen zien hoe lang andere mensen mijn profielfoto bekeken hebben zodat ik op die manier kan zien wie er eventueel meer interesse in mij heeft dan andere gebruikers.
 
 
+
+***
 ## Tinder
 Het aanmaken van een Tinder account is vrij eenvoudig. Je kunt er de eerste keer voor kiezen om je Tinder te koppelen aan je Facebook account, dit zou voor een bepaalde groep mensen de drempel om een account aan te maken een stuk lager maken. Omdat zij dan vrijwel direct kunnen beginnen met het swipen op Tinder.
 
@@ -61,8 +72,26 @@ Er worden niet veel verschillende kleuren gebruikt waardoor de look and feel vri
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.49.56.jpg?raw=true)
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.50.03.jpg?raw=true)
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.50.16.jpg?raw=true)
+***
+### Bumble
+Bumble is voor de serieuze relatie zoekers.
+Bij een man vrouw match kan alleen de vrouw het eerste berichtje sturen om zo het gesprek te starten.
+Bij een man man of vrouw vrouw match kunnen beide gebruikers beginnen met het gesprek.
+![Bumble](https://cdn.vox-cdn.com/thumbor/_D_SR9UUwU4SV11xzJ17bHY_FeM=/0x0:1355x1016/1820x1213/filters:focal(584x436:800x652):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/55682863/bumblesuper.0.jpg)
+***
 
+### De App
+Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto te kunnen bekijken moet hij of zij  een knop indrukt houden. Wanneer de knop weer los gelaten word is de foto niet meer zichtbaar.
 
+Na het bekijken van de profielfoto  kan de  gebruiker ervoor kiezen om het betreffende profiel te liken of te disliken.
+
+Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten.
+Beide gebruikers kunnen van elkaar zien hoe lang ze elkaars profiel bekeken hebben .
+### Feature
+Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
+
+### Wireflow
+![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Screen%20Shot%202020-03-05%20at%2022.02.55.jpg?raw=true)
 * * *
 
 ### Style Guide
