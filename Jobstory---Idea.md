@@ -14,6 +14,8 @@ Na het bekijken van de profielfoto  kan de  gebruiker ervoor kiezen om het betre
 
 Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten, er is dan sprake van een match.
 Beide gebruikers kunnen zien hoe lang hun eigen profielfoto bekeken is door de ander.
+
+De twee gebruikers kunnen nu met elkaar chatten.
 ### Feature
 Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
 
