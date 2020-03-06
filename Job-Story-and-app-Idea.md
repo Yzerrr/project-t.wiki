@@ -19,4 +19,6 @@ De twee gebruikers kunnen nu met elkaar chatten.
 ### Feature
 Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
 
+[Demo](https://vimeo.com/396038496)
+
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/3phones.png?raw=true)
