@@ -21,3 +21,10 @@ Dit zijn de eerste schetsen die ik voor mijn feature gemaakt hebt. Ik heb even z
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/Scanned%20Doc.jpg?raw=true )
 ***
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/3phones.png?raw=true)
+
+### Wireflow
+![cover](https://github.com/Yzerrr/project-t/blob/master/img/wireflow.jpg?raw=true)
+
+Ideal state
+Error state
+Emtpy State
