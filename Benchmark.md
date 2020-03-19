@@ -93,7 +93,7 @@ Ook kwam ik er achter dat veel gebruikers niet precies weten hoe ze het gesprek 
 
 ![example](https://github.com/Yzerrr/project-t/blob/master/img/chats.jpg)
 
-Het gesprek beginnen. Een onderwerp vinden, dat is waar ik over na ben gaan denken. Hoe kan ik ervoor zorgen dat gebruikers na een match een aantal onderwerpen hebben die ze aan elkaar kunnen voorleggen.  Ik ga dit doen door een aantal vragen van de website 36questionsinlove toe te passen aan  mijn dating app.  
+Matchen, het gesprek beginnen, onderwerpen vinden om het over te hebben, dat is waar ik over na ben gaan denken. Hoe kan ik ervoor zorgen dat gebruikers na een match een aantal onderwerpen hebben die ze aan elkaar kunnen voorleggen.  Ik ga dit doen door een aantal vragen van de website 36questionsinlove toe te passen aan  mijn dating app.  Na elke vraag wordt de profielfoto van de andere gebruiker steeds duidelijker en  na alle vragen volledig zichtbaar.   
 
 ***
 ### De App
