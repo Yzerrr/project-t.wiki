@@ -13,8 +13,8 @@ Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto
 Na het beantwoorden kan de gebruiker de profielfoto bekijken en ervoor kiezen om het profiel te liken of disliken. 
 
 Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten, er is dan sprake van een match. De twee gebruikers kunnen nu met elkaar chatten.
-
+***
 Profielen pagina - vragen pagina - resultaat pagina
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/Scanned%20Doc.jpg?raw=true )
-
+***
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/3phones.png?raw=true)
