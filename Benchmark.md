@@ -45,6 +45,7 @@ Er worden niet veel verschillende kleuren gebruikt waardoor de look and feel vri
 
 ### screenshots
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.54.22.jpg?raw=true)
+[Beeld: Tinder](https://tinder.com/)
 * * *
 ### Breeze
 
@@ -52,6 +53,7 @@ Bij Breeze is het anders dan bij andere dating apps niet zo dat je oneindig door
 Ook is het zo dat  gebruikers hier niet met elkaar kunnen chatten. Na een match krijgen de twee gebruikers een agenda te zien waar zij een datum kunnen prikken. Na een match ben je dus direct aan het plannen voor je eerste date. 
 
 ![Breeze](https://github.com/Yzerrr/project-t/blob/master/img/Breeze.jpg)
+[Beeld: Breeze.social](https://breeze.social/)
 ***
 ## 36questionsinlove
 
@@ -78,12 +80,14 @@ Ook is het zo dat  gebruikers hier niet met elkaar kunnen chatten. Na een match 
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.49.56.jpg?raw=true)
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.50.03.jpg?raw=true)
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.50.16.jpg?raw=true)
+[Beeld: 36questionsinlove ](http://36questionsinlove.com/)
 ***
 ### Bumble
 Bumble is voor de serieuze relatie zoekers.
 Bij een man vrouw match kan alleen de vrouw het eerste berichtje sturen om zo het gesprek te starten.
 Bij een man man of vrouw vrouw match kunnen beide gebruikers beginnen met het gesprek.
 ![Bumble](https://cdn.vox-cdn.com/thumbor/_D_SR9UUwU4SV11xzJ17bHY_FeM=/0x0:1355x1016/1820x1213/filters:focal(584x436:800x652):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/55682863/bumblesuper.0.jpg)
+[Beeld: Bumble ](https://bumble.com/)
 *** 
  
 ### Conclusie
@@ -107,6 +111,7 @@ Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft 
 
 ### Wireflow
 ![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Wireflow.jpg)
+[Beeld : JY](#)
 * * *
 
 ### Style Guide
