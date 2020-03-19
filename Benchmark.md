@@ -46,7 +46,13 @@ Er worden niet veel verschillende kleuren gebruikt waardoor de look and feel vri
 ### screenshots
 ![](https://github.com/Yzerrr/Project-Tech/blob/master/img/Screen%20Shot%202020-02-15%20at%2015.54.22.jpg?raw=true)
 * * *
+### Breeze
 
+Bij Breeze is het anders dan bij andere dating apps niet zo dat je oneindig door kan blijven swipen. In plaats daarvan krijgt de gebruiker een beperkt aantal profielen op een dag te zien. 
+Ook is het zo dat  gebruikers hier niet met elkaar kunnen chatten. Na een match krijgen de twee gebruikers een agenda te zien waar zij een datum kunnen prikken. Na een match ben je dus direct aan het plannen voor je eerste date. 
+
+![Breeze](https://github.com/Yzerrr/project-t/blob/master/img/Breeze.jpg)
+***
 ## 36questionsinlove
 
 36questionsinlove is een website  waarop gebruikers 36 vragen kunnen beantwoorden om elkaar beter te leren kennen. De uitkomst van de vragen wordt niet ingevuld en verstuurd naar de website. Het gaat hierbij echt om het gesprek wat je met je potenciele date voert.
@@ -78,8 +84,18 @@ Bumble is voor de serieuze relatie zoekers.
 Bij een man vrouw match kan alleen de vrouw het eerste berichtje sturen om zo het gesprek te starten.
 Bij een man man of vrouw vrouw match kunnen beide gebruikers beginnen met het gesprek.
 ![Bumble](https://cdn.vox-cdn.com/thumbor/_D_SR9UUwU4SV11xzJ17bHY_FeM=/0x0:1355x1016/1820x1213/filters:focal(584x436:800x652):format(webp)/cdn.vox-cdn.com/uploads/chorus_image/image/55682863/bumblesuper.0.jpg)
-***
+*** 
+ 
+### Conclusie
 
+Bij meer een deel van de dating apps draait het vooral om de foto’s die gebruikers van elkaar kunnen bekijken. De eerste indruk speelt dan ook een grote rol.  
+Ook kwam ik er achter dat veel gebruikers niet precies weten hoe ze het gesprek na een match moeten beginnen.  Op het internet zijn genoeg websites te vinden waar “tips en tricks” worden gedeeld over hoe je dit het beste kunt aanpakken.  
+
+![example](https://github.com/Yzerrr/project-t/blob/master/img/chats.jpg)
+
+Het gesprek beginnen. Een onderwerp vinden, dat is waar ik over na ben gaan denken. Hoe kan ik ervoor zorgen dat gebruikers na een match een aantal onderwerpen hebben die ze aan elkaar kunnen voorleggen.  Ik ga dit doen door een aantal vragen van de website 36questionsinlove toe te passen aan  mijn dating app.  
+
+***
 ### De App
 Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto te kunnen bekijken moet hij of zij antwoord geven op een aantal vragen.
 
