@@ -91,7 +91,7 @@ Beide gebruikers kunnen van elkaar zien hoe lang ze elkaars profiel bekeken hebb
 Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
 
 ### Wireflow
-![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Screen%20Shot%202020-03-05%20at%2022.02.55.jpg?raw=true)
+![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Wireflow.jpg)
 * * *
 
 ### Style Guide
