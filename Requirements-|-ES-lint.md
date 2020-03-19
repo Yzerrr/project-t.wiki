@@ -32,6 +32,7 @@ Eslint zorgt ervoor dat je code voldoet aan een aantal vooraf opgestelde regels,
 * Enkele ' ' 
 * Use an object literal ({} or {a: 0, b: 1, c: 2}) instead.
 * Methods can be defined on object literals using the method shorthand ({method() {… }}) in place of a colon immediately followed by a function or arrow function literal.
+* uses , for line breaks in a array
 
 [Airbnb](https://github.com/airbnb/javascript#variables) 
 [Google](https://google.github.io/styleguide/cppguide.html)
