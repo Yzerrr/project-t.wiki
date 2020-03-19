@@ -25,11 +25,12 @@ Dit zijn de eerste schetsen die ik voor mijn feature gemaakt hebt. Ik heb even z
 ***
 ### Wireframe
 ![wireframe](https://github.com/Yzerrr/project-t/blob/master/img/B00D127E-7751-4BAA-A8A3-A84DC466FF0F_4_5005_c.jpeg?raw=true)
+[Beeld: JY](#)
 ### Wireflow
 ![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Wireflow.jpg)
 
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/3phones.png?raw=true)
-
+[Beeld: JY](#)
 
 Ideal state
 Error state
