@@ -22,6 +22,14 @@ Wont have: advertisements
 
 
 Eslint zorgt ervoor dat je code voldoet aan een aantal vooraf opgestelde regels, deze regels worden ook wel code standaarden genoemd, hierdoor  blijft je code consequent en leesbaar voor je zelf en voor andere.  Twee bekenden code standaarden die je zou kunnen gebruiken zijn die van Google en Airbnb.  Zo gebruikt Airbnb  bijvoorbeeld CamelCase voor  alle variabelen.  
+
+* dubbele " "
+* let voor variabelen
+* camelCase voor variabelen en Camelcase voor functions
+* 4 spatie's in plaats van tabs
+* Checkt typOf | Undefined 
+* Hoofdletter gebruik voor Constanten
+
 #### Airbnb
 * CamelCase
 * Const en let
