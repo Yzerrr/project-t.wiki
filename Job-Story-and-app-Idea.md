@@ -14,7 +14,10 @@ Na het beantwoorden kan de gebruiker de profielfoto bekijken en ervoor kiezen om
 
 Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten, er is dan sprake van een match. De twee gebruikers kunnen nu met elkaar chatten.
 ***
-Profielen pagina - vragen pagina - resultaat pagina
+### Schetsen
+Dit zijn de eerste schetsen die ik voor mijn feature gemaakt hebt. Ik heb even zitten twijfelen omdat ik niet helemaal zeker was voor welke job story ik moest kiezen. uiteindelijk heb ik gekozen voor het beantwoorden van vragen. 
+
+* Profielen pagina - vragen pagina - resultaat pagina
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/Scanned%20Doc.jpg?raw=true )
 ***
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/3phones.png?raw=true)
