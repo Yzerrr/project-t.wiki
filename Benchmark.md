@@ -81,12 +81,11 @@ Bij een man man of vrouw vrouw match kunnen beide gebruikers beginnen met het ge
 ***
 
 ### De App
-Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto te kunnen bekijken moet hij of zij  een knop indrukt houden. Wanneer de knop weer los gelaten word is de foto niet meer zichtbaar.
+Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto te kunnen bekijken moet hij of zij antwoord geven op een aantal vragen.
 
-Na het bekijken van de profielfoto  kan de  gebruiker ervoor kiezen om het betreffende profiel te liken of te disliken.
+Na het beantwoorden kan de gebruiker de profielfoto bekijken en ervoor kiezen om het profiel te liken of disliken.
 
-Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten.
-Beide gebruikers kunnen van elkaar zien hoe lang ze elkaars profiel bekeken hebben .
+Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten, er is dan sprake van een match. De twee gebruikers kunnen nu met elkaar chatten.
 ### Feature
 Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
 
