@@ -20,8 +20,9 @@ Dit zijn de eerste schetsen die ik voor mijn feature gemaakt hebt. Ik heb even z
 * Profielen pagina - vragen pagina - resultaat pagina
 ![cover](https://github.com/Yzerrr/project-t/blob/master/img/Scanned%20Doc.jpg?raw=true )
 ***
-
-
+### Style Guide
+[Style Guide](https://github.com/Yzerrr/project-t/wiki/Style-guide)
+***
 ### Wireframe
 ![wireframe](https://github.com/Yzerrr/project-t/blob/master/img/B00D127E-7751-4BAA-A8A3-A84DC466FF0F_4_5005_c.jpeg?raw=true)
 ### Wireflow
