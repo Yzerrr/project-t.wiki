@@ -22,6 +22,8 @@ Sublime vind ik persoonlijk handig om bijvoorbeeld even snel een css (of ander) 
 + Extensies 
 + Themes
 
+-- Sublime heeft niet zo’n mooie UI om instellingen aan te passen.
+
 [ SublimeText](https://www.sublimetext.com/)
 
 ### VsCode - Geïnstalleerd
