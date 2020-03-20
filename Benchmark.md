@@ -106,8 +106,7 @@ Een gebruiker krijgt een naam, leeftijd en woonplaats te zien. Om de profielfoto
 Na het beantwoorden kan de gebruiker de profielfoto bekijken en ervoor kiezen om het profiel te liken of disliken.
 
 Wanneer twee gebruikers elkaar geliked hebben kunnen zij met elkaar chatten, er is dan sprake van een match. De twee gebruikers kunnen nu met elkaar chatten.
-### Feature
-Het aantal seconden bijhouden van hoe lang een gebruiker naar een profiel heeft gekeken.
+
 
 ### Wireflow
 ![Wireflow](https://github.com/Yzerrr/project-t/blob/master/img/Wireflow.jpg)
